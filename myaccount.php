@@ -36,7 +36,6 @@
         width:20%;
         max-width:300px;
         
-        
         border:1px solid grey;
         font-family: serif;
 /*        display: inline;*/
